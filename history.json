@@ -8236,5 +8236,31 @@
       "title": "Micromorts \u2013 visualizing your chances of dying doing everyday activities",
       "url": "https://hugo0.com/micromorts"
     }
+  ],
+  "2026-12-03": [
+    {
+      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+      "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+    },
+    {
+      "title": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/"
+    },
+    {
+      "title": "NSA advises immediate transition to post-quantum cryptography",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
+    },
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+    },
+    {
+      "title": "The end of freelance web development",
+      "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me"
+    },
+    {
+      "title": "Nvidia partners with SpaceX to launch datacenters into space",
+      "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
+    }
   ]
 }
