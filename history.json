@@ -8432,5 +8432,31 @@
       "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
       "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations"
     }
+  ],
+  "2026-12-09": [
+    {
+      "title": "Anneal \u2013 Formal verification for Rust programs in Lean 4",
+      "url": "https://github.com/google/anneal"
+    },
+    {
+      "title": "Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+    },
+    {
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/"
+    },
+    {
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+    },
+    {
+      "title": "Theta \u2013 A foundation model trained on neural network weights directly",
+      "url": "https://weightspacelabs.ai/theta/"
+    },
+    {
+      "title": "The 10 Levels of Shader Math",
+      "url": "https://fragcoord.xyz/t/tf1bv2g5"
+    }
   ]
 }
