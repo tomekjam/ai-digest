@@ -8458,5 +8458,35 @@
       "title": "The 10 Levels of Shader Math",
       "url": "https://fragcoord.xyz/t/tf1bv2g5"
     }
+  ],
+  "2026-12-10": [
+    {
+      "title": "Qwen-SVG",
+      "url": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    {
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/"
+    },
+    {
+      "title": "Worst Car Rental Ever",
+      "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html"
+    },
+    {
+      "title": "GitHub Sponsors took a $1k fee on a $1k donation",
+      "url": "https://hyperknot.com/blog/github-sponsors-fee-bug/"
+    },
+    {
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "title": "Private equity is making pet care worse, vets and owners say",
+      "url": "https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care"
+    },
+    {
+      "title": "GitLab pushes a prompt injection to every instance",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    }
   ]
 }
