@@ -8506,5 +8506,35 @@
       "title": "The abc conjecture [pdf]",
       "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
     }
+  ],
+  "2026-12-13": [
+    {
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798"
+    },
+    {
+      "title": "I found re-used images in Alzheimer's papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/"
+    },
+    {
+      "title": "The extended Riemann hypothesis",
+      "url": "https://math.mit.edu/~drew/erh/"
+    },
+    {
+      "title": "Disappearing White Christmas",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/"
+    },
+    {
+      "title": "Apple's password reset was offline with error 503",
+      "url": "https://iforgot.apple.com/"
+    },
+    {
+      "title": "First steps on a new server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/"
+    },
+    {
+      "title": "Memory safe C and C++, checked at compile time",
+      "url": "https://safe-c-project.github.io/"
+    }
   ]
 }

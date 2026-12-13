@@ -7,6 +7,7 @@ layout: default
 
 *AI-curated tech news, updated daily.*
 
+- [Sunday, December 13, 2026](2026-12-13)
 - [Saturday, December 12, 2026](2026-12-12)
 - [Thursday, December 10, 2026](2026-12-10)
 - [Wednesday, December 09, 2026](2026-12-09)
@@ -36,4 +37,3 @@ layout: default
 - [Saturday, November 14, 2026](2026-11-14)
 - [Friday, November 13, 2026](2026-11-13)
 - [Thursday, November 12, 2026](2026-11-12)
-- [Wednesday, November 11, 2026](2026-11-11)
