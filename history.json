@@ -8536,5 +8536,39 @@
       "title": "Memory safe C and C++, checked at compile time",
       "url": "https://safe-c-project.github.io/"
     }
+  ],
+  "2026-12-15": [
+    {
+      "title": "Skydive",
+      "url": "https://openai.com/index/meet-skydive/"
+    },
+    {
+      "title": "DeepSeek-v4.1-Flash-1214",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+    },
+    {
+      "title": "HashiCorp HCP Terraform is still down after the weekend",
+      "url": "https://status.hashicorp.com"
+    },
+    {
+      "title": "Permission received from Arm to keep running this site",
+      "url": "https://arm.jonpalmisc.com/?date=20261214"
+    },
+    {
+      "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+    },
+    {
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "url": "https://news.ycombinator.com/item?id=50890747"
+    },
+    {
+      "title": "Gemini Agent",
+      "url": "https://gemini.google/overview/agent/"
+    },
+    {
+      "title": "No home",
+      "url": "https://ethanmarcotte.com/wrote/no-home/"
+    }
   ]
 }
