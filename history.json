@@ -8570,5 +8570,27 @@
       "title": "No home",
       "url": "https://ethanmarcotte.com/wrote/no-home/"
     }
+  ],
+  "2026-12-16": [
+    {
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g"
+    },
+    {
+      "title": "OpenPilot 1.0",
+      "url": "https://blog.comma.ai/openpilot1.0/"
+    },
+    {
+      "title": "Principles of Loop Engineering",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/"
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "url": "https://go.dev/blog/llm-era"
+    },
+    {
+      "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+      "url": "https://www.health100.com/phr_privacy_policy"
+    }
   ]
 }
