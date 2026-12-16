@@ -8573,24 +8573,32 @@
   ],
   "2026-12-16": [
     {
-      "title": "Researcher releases iOS zero-day after no response from Apple",
-      "url": "https://github.com/lostfnm/hotd0g"
+      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74"
     },
     {
       "title": "OpenPilot 1.0",
       "url": "https://blog.comma.ai/openpilot1.0/"
     },
     {
-      "title": "Principles of Loop Engineering",
-      "url": "https://jonathannen.com/principles-of-loop-engineering/"
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g"
     },
     {
-      "title": "Go Contributions in the LLM Era",
-      "url": "https://go.dev/blog/llm-era"
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
     },
     {
       "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
       "url": "https://www.health100.com/phr_privacy_policy"
+    },
+    {
+      "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+      "url": "https://cloud-lab-lovis.vercel.app"
     }
   ]
 }
