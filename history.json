@@ -8832,5 +8832,19 @@
       "title": "Pi Roam",
       "url": "https://pi.dev/roam"
     }
+  ],
+  "2026-12-23": [
+    {
+      "title": "Starship Caught",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt"
+    },
+    {
+      "title": "Tell HN: Upvote interesting stories on /newest",
+      "url": "https://news.ycombinator.com/item?id=51008888"
+    },
+    {
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "url": "https://mistral.ai/pricing/"
+    }
   ]
 }
