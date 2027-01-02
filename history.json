@@ -9160,5 +9160,39 @@
       "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
       "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/"
     }
+  ],
+  "2027-01-02": [
+    {
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html"
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014"
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/"
+    },
+    {
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/"
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base"
+    },
+    {
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1"
+    },
+    {
+      "title": "The frustrations of Show HN in the AI age",
+      "url": "https://timjansen.id/p/feed/post/21"
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/"
+    }
   ]
 }
